@@ -1,0 +1,505 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="aUpCuWskHURa5w3j1Uwr">
+    <mxGraphModel dx="1289" dy="963" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="#FFFFFF" math="0" shadow="0" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=28;fontColor=#22334D;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;PROMUEVE MÉRIDA · PIZARRA LEAN · INICIO DE TRATAMIENTO BIOLÓGICO&lt;/font&gt;" vertex="1">
+          <mxGeometry height="52" width="7750" x="11" y="-127" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=17;fontColor=#325E87;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 48px;&quot;&gt;TIEMPO Y RECORRIDO DEL PACIENTE →    Actividades en paralelo; no todas aplican a todos los pacientes.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="33" width="5600" x="516" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-0" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 48px;&quot;&gt;1. ANTICIPACIÓN&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="516" x="500" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-1" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;2. DECISIÓN TERAPÉUTICA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="516" x="1025" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-2" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;3. PETICIONES INICIALES&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="516" x="1550" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-3" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;4. PRUEBAS, PREVENTIVA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="516" x="2075" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-4" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;5. REVISIÓN REUMA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="516" x="2600" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-5" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;6. DERIVACIÓN A FARMACIA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="516" x="3125" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-6" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;7. VALIDACIÓN FH&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="516" x="3650" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-7" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;8. GESTIÓN Y CITACIÓN&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="516" x="4175" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-8" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;9. PRIMERA DISPENSACIÓN Y ADMINISTRACIÓN&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="516" x="4700" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="fase-9" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;spacing=6;fontColor=#3B506B;fillColor=#EAF0F8;strokeColor=#C8D6E8;strokeWidth=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;10. SEGUIMIENTO / CONTINUIDAD&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="3147" x="5225" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="carril-0" parent="1" style="swimlane;horizontal=0;startSize=205;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=20;spacing=14;fontColor=#263849;fillColor=#D8E8FA;swimlaneFillColor=#F0F6FF;strokeColor=#82ABD7;strokeWidth=1.3;fillOpacity=100;swimlaneFillOpacity=100;container=1;collapsible=0;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;REUMATOLOGÍA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="760" width="8080" x="292" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-1" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="730" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-2" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="1255" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-3" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="1780" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-4" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="2305" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-5" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="2830" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-6" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="3355" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-7" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="3880" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-8" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="4405" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-9" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="4930" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-10" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="5455" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-11" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="5980" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-12" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="6505" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-13" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="7030" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-0-14" parent="carril-0" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="730" width="1" x="7555" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A01" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A01&lt;/b&gt;&lt;br/&gt;Anticipación de pruebas «en avanti»: si se prevé necesidad de biológico por mal control, pueden adelantar analítica y Preventiva antes de la decisión formal. No ocurre en todos los pacientes." vertex="1">
+          <mxGeometry height="173" width="247" x="216" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A04" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A04&lt;/b&gt;&lt;br/&gt;PROs e índices de actividad se recogen habitualmente en el seguimiento. No son exclusivos del inicio de biológico. El proceso previo se mapeará en otra sesión." vertex="1">
+          <mxGeometry height="173" width="247" x="474" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A02" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A02&lt;/b&gt;&lt;br/&gt;En consulta se toma la decisión de iniciar un biológico o una terapia dirigida cuando la situación del paciente lo requiere." vertex="1">
+          <mxGeometry height="173" width="247" x="741" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A03" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A03&lt;/b&gt;&lt;br/&gt;Se explica verbalmente al paciente el tratamiento y el recorrido previo al inicio; se recoge consentimiento verbal. La información escrita se ofrece si se solicita." vertex="1">
+          <mxGeometry height="173" width="247" x="999" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A05" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A05&lt;/b&gt;&lt;br/&gt;Se comprueba si ya pasó por Medicina Preventiva. Si no está valorado o está pendiente, se solicita la intervención; en algunas patologías se anticipa desde el diagnóstico." vertex="1">
+          <mxGeometry height="173" width="247" x="1266" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A06" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A06&lt;/b&gt;&lt;br/&gt;Se solicitan las dos pruebas: Mantoux e IGRA. La organización del Mantoux se coordina con Enfermería de Reumatología/Hospital de Día." vertex="1">
+          <mxGeometry height="173" width="247" x="1524" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A07" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A07&lt;/b&gt;&lt;br/&gt;Se solicitan serología y bioquímica, y radiografía de tórax cuando no consta una realizada durante el último año, según el circuito relatado." vertex="1">
+          <mxGeometry height="173" width="247" x="1266" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A08" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A08&lt;/b&gt;&lt;br/&gt;Se entrega al paciente el volante para analítica, incluido IGRA. La extracción se hace en el hospital sin cita previa, según horario establecido." vertex="1">
+          <mxGeometry height="173" width="247" x="1524" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A14" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A14&lt;/b&gt;&lt;br/&gt;En casos de necesidad rápida o de solicitud de Preventiva sin respuesta, Reumatología llama directamente a la enfermera referente de Medicina Preventiva." vertex="1">
+          <mxGeometry height="173" width="247" x="1791" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A11" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A11&lt;/b&gt;&lt;br/&gt;Si Mantoux positivo, Enfermería avisa y se fuerza revisión presencial fuera de cita ordinaria para valorar e iniciar profilaxis. IGRA positivo puede conocerse en revisión posterior." vertex="1">
+          <mxGeometry height="173" width="247" x="2049" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-OBS-MI" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;OBS-MI&lt;/b&gt;&lt;br/&gt;Un facultativo refiere derivar algunos IGRA positivos a Medicina Interna para conocimiento/seguimiento. No se confirmó como circuito universal." vertex="1">
+          <mxGeometry height="173" width="247" x="1791" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A19" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A19&lt;/b&gt;&lt;br/&gt;En revisión, Reumatología comprueba resultados de las pruebas prebiológicas, situación vacunal e intervención de Preventiva; la consulta se intenta fijar lo antes posible." vertex="1">
+          <mxGeometry height="173" width="247" x="2316" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A20" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A20&lt;/b&gt;&lt;br/&gt;Puede derivar a Farmacia aun con pruebas o vacunación pendientes, asignando más margen antes de la cita. No implica que el tratamiento esté listo para iniciarse." vertex="1">
+          <mxGeometry height="173" width="247" x="2574" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P02" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P02&lt;/b&gt;&lt;br/&gt;Estimación del grupo: 20–30 % de pacientes regresan a revisión sin todos los requisitos previos completos para avanzar sin incidencias. Porcentaje sin medir." vertex="1">
+          <mxGeometry height="173" width="247" x="2316" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P05" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P05&lt;/b&gt;&lt;br/&gt;Visita presencial de escaso valor añadido cuando solo se comprueba documentación y se hace e-consulta: desplazamiento del paciente, a veces para una revisión de minutos. La revisión clínica sí es necesaria." vertex="1">
+          <mxGeometry height="217" width="247" x="2574" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A21" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A21&lt;/b&gt;&lt;br/&gt;E-consulta a FH: diagnóstico, tratamiento previo, tratamiento solicitado y a veces actividad de enfermedad. Se añade «ver informe clínico» para información completa por límite de espacio." vertex="1">
+          <mxGeometry height="173" width="247" x="2841" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A22" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A22&lt;/b&gt;&lt;br/&gt;Modalidades formales: ordinaria o preferente. Cuando se requiere resolución rápida, se añade llamada telefónica directa a Farmacia." vertex="1">
+          <mxGeometry height="173" width="247" x="3099" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A23" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A23&lt;/b&gt;&lt;br/&gt;Llamada urgente por dos motivos: alta actividad clínica, o evitar otro viaje a pacientes alejados/ya presentes. Contacto con responsable de inmunomediadas y, si no responde, jefatura de FH." vertex="1">
+          <mxGeometry height="173" width="247" x="2841" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P07" parent="carril-0" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P07&lt;/b&gt;&lt;br/&gt;Los pacientes de Tierra de Barros se desplazan a Mérida: no disponen allí de Reumatología ni de Farmacia Hospitalaria. Las visitas no coordinadas generan viajes adicionales." vertex="1">
+          <mxGeometry height="173" width="247" x="3099" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="carril-1" parent="1" style="swimlane;horizontal=0;startSize=205;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=20;spacing=14;fontColor=#263849;fillColor=#E8DDF7;swimlaneFillColor=#F7F2FD;strokeColor=#AA96C8;strokeWidth=1.3;fillOpacity=100;swimlaneFillOpacity=100;container=1;collapsible=0;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;MEDICINA PREVENTIVA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="870" width="8080" x="292" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-1" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="730" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-2" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="1255" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-3" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="1780" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-4" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="2305" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-5" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="2830" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-6" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="3355" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-7" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="3880" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-8" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="4405" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-9" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="4930" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-10" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="5455" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-11" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="5980" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-12" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="6505" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-13" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="7030" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-1-14" parent="carril-1" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="840" width="1" x="7555" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A13-A15" parent="carril-1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A13-A15&lt;/b&gt;&lt;br/&gt;Medicina Preventiva revisa resultados de serología y cartilla vacunal, identifica vacunas pendientes y define la actualización necesaria." vertex="1">
+          <mxGeometry height="173" width="247" x="1791" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A16" parent="carril-1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A16&lt;/b&gt;&lt;br/&gt;Se inicia o actualiza vacunación. Según el acuerdo local descrito, no todas las pautas deben estar completas antes del biológico; las vacunas vivas requieren tratamiento diferenciado." vertex="1">
+          <mxGeometry height="173" width="247" x="2049" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A17" parent="carril-1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A17&lt;/b&gt;&lt;br/&gt;Vacunación anticipada frente a herpes zóster si se prevén tratamientos que puedan requerirla (p. ej., inhibidores JAK). La administra Medicina Preventiva del hospital." vertex="1">
+          <mxGeometry height="173" width="247" x="1791" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A18" parent="carril-1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A18&lt;/b&gt;&lt;br/&gt;En circuitos urgentes o solicitudes extraviadas, se gestiona directamente con la enfermera referente de Preventiva, en vez de esperar al circuito ordinario." vertex="1">
+          <mxGeometry height="173" width="247" x="2049" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P01" parent="carril-1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P01&lt;/b&gt;&lt;br/&gt;Estimación: 10–20 % de solicitudes de Preventiva se pierden, traspapelan o quedan sin activarse en el buzón de órdenes clínicas. A veces se descubre meses después." vertex="1">
+          <mxGeometry height="173" width="247" x="1791" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P03" parent="carril-1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P03&lt;/b&gt;&lt;br/&gt;Dependencia elevada de la enfermera referente (Yolanda). Sus vacaciones/ausencias pueden afectar a la continuidad y a la resolución rápida de incidencias." vertex="1">
+          <mxGeometry height="173" width="247" x="2049" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-T05" parent="carril-1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#D6EAFE;strokeColor=#96B9DA;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;T05&lt;/b&gt;&lt;br/&gt;Según el protocolo local descrito por el equipo, el biológico no se inicia hasta 3 semanas después de la vacuna de la gripe. Pendiente cotejo documental del protocolo." vertex="1">
+          <mxGeometry height="173" width="247" x="1791" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="carril-2" parent="1" style="swimlane;horizontal=0;startSize=205;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=20;spacing=14;fontColor=#263849;fillColor=#F9E7CF;swimlaneFillColor=#FFF7E9;strokeColor=#D9B583;strokeWidth=1.3;fillOpacity=100;swimlaneFillOpacity=100;container=1;collapsible=0;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;ENFERMERÍA REUMA / HOSP DÍA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="720" width="8080" x="292" y="1960" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-1" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="730" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-2" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="1255" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-3" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="1780" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-4" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="2305" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-5" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="2830" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-6" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="3355" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-7" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="3880" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-8" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="4405" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-9" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="4930" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-10" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="5455" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-11" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="5980" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-12" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="6505" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-13" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="7030" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-2-14" parent="carril-2" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="690" width="1" x="7555" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A09" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A09&lt;/b&gt;&lt;br/&gt;Enfermería de Reumatología/Hospital de Día realiza el Mantoux en el circuito de consulta; organiza una lectura a las 48 horas teniendo en cuenta días laborables." vertex="1">
+          <mxGeometry height="173" width="247" x="1266" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-T01" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#D6EAFE;strokeColor=#96B9DA;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;T01&lt;/b&gt;&lt;br/&gt;Lectura del Mantoux a las 48 horas de su administración." vertex="1">
+          <mxGeometry height="173" width="247" x="1524" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A10" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A10&lt;/b&gt;&lt;br/&gt;Según el protocolo descrito por el equipo, si Mantoux negativo se repite a la semana (booster) por riesgo de falsos negativos en ciertos pacientes." vertex="1">
+          <mxGeometry height="173" width="247" x="1791" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-T02" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#D6EAFE;strokeColor=#96B9DA;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;T02&lt;/b&gt;&lt;br/&gt;Una semana hasta repetir Mantoux con resultado negativo, según protocolo referido." vertex="1">
+          <mxGeometry height="173" width="247" x="2049" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-N-AVISO" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;N-AVISO&lt;/b&gt;&lt;br/&gt;Cuando la lectura del Mantoux es positiva, Enfermería avisa directamente a Reumatología para valoración presencial y decisión clínica." vertex="1">
+          <mxGeometry height="173" width="247" x="1791" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A36" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A36&lt;/b&gt;&lt;br/&gt;Tras primera dispensación de biológico subcutáneo en FH, el paciente sube a Enfermería de Reumatología: formación práctica y primera administración, según circuito relatado." vertex="1">
+          <mxGeometry height="173" width="247" x="4416" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A38" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A38&lt;/b&gt;&lt;br/&gt;En tratamientos intravenosos, administración en Hospital de Día. Enfermería organiza o interviene en la cita; mecanismo preciso pendiente de revisión." vertex="1">
+          <mxGeometry height="173" width="247" x="4674" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P12" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P12&lt;/b&gt;&lt;br/&gt;La primera administración y la educación práctica no siempre tienen una cita de Enfermería coordinada con FH; pueden requerir gestión improvisada." vertex="1">
+          <mxGeometry height="173" width="247" x="4416" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P13" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P13&lt;/b&gt;&lt;br/&gt;Rotación y sustituciones de Enfermería especializada: alto impacto en continuidad, capacitación y funcionamiento de Hospital de Día." vertex="1">
+          <mxGeometry height="173" width="247" x="4674" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A37" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A37&lt;/b&gt;&lt;br/&gt;Algunos pacientes regresan para siguientes administraciones por inseguridad o dificultades de autoinyección; en ocasiones se les remite a Atención Primaria." vertex="1">
+          <mxGeometry height="173" width="247" x="4941" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P14" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P14&lt;/b&gt;&lt;br/&gt;La administración posterior en Atención Primaria no se asume de forma homogénea: existen reticencias o falta de formación en determinados centros." vertex="1">
+          <mxGeometry height="173" width="247" x="5199" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P15" parent="carril-2" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P15&lt;/b&gt;&lt;br/&gt;Algunos pacientes que acuden a Enfermería aprovechan para solicitar atención del reumatólogo sin cita; interrupciones y pacientes sobrevenidos." vertex="1">
+          <mxGeometry height="173" width="247" x="4941" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="carril-3" parent="1" style="swimlane;horizontal=0;startSize=205;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=20;spacing=14;fontColor=#263849;fillColor=#D7F0E1;swimlaneFillColor=#F0FAF4;strokeColor=#8DBFA1;strokeWidth=1.3;fillOpacity=100;swimlaneFillOpacity=100;container=1;collapsible=0;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;FARMACIA HOSPITALARIA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="1150" width="8080" x="292" y="2710" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-1" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="730" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-2" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="1255" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-3" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="1780" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-4" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="2305" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-5" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="2830" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-6" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="3355" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-7" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="3880" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-8" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="4405" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-9" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="4930" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-10" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="5455" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-11" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="5980" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-12" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="6505" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-13" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="7030" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-3-14" parent="carril-3" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1120" width="1" x="7555" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A24" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A24&lt;/b&gt;&lt;br/&gt;Farmacia recibe e-consulta ordinaria/preferente. Para casos urgentes puede recibir además llamada telefónica dirigida al equipo de pacientes externos." vertex="1">
+          <mxGeometry height="173" width="247" x="2841" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A25" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A25&lt;/b&gt;&lt;br/&gt;Se abre e-consulta y se accede al informe clínico, al que suele remitir la solicitud. Los farmacéuticos indicaron que la información estaba disponible: por verificar en detalle." vertex="1">
+          <mxGeometry height="173" width="247" x="3366" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A26" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A26&lt;/b&gt;&lt;br/&gt;Se revisan informe, tratamientos previos y medicación concomitante. Mañana contrastar si constan realmente comorbilidades, antecedentes, contraindicaciones y justificación." vertex="1">
+          <mxGeometry height="173" width="247" x="3624" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A27" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A27&lt;/b&gt;&lt;br/&gt;Se revisan analítica, estudio prebiológico, situación vacunal e intervención de Medicina Preventiva; algunos pacientes llegan con requisitos aún pendientes." vertex="1">
+          <mxGeometry height="173" width="247" x="3366" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A28" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A28&lt;/b&gt;&lt;br/&gt;Se consulta el «semáforo»: criterios del protocolo regional aprobado para la indicación/tratamiento solicitado. No es por sí solo una validación favorable." vertex="1">
+          <mxGeometry height="173" width="247" x="3624" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A29" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A29&lt;/b&gt;&lt;br/&gt;Si falta valoración o vacunación, FH contacta con Medicina Preventiva para aclarar/completar el circuito; frecuentemente utiliza la vía directa con Enfermería referente." vertex="1">
+          <mxGeometry height="173" width="247" x="3366" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A30" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A30&lt;/b&gt;&lt;br/&gt;Se realiza valoración farmacoterapéutica y se decide cómo continúa la solicitud (continuar, pendiente, aclarar); estados y criterios de decisión por detallar mañana." vertex="1">
+          <mxGeometry height="173" width="247" x="3624" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P04" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P04&lt;/b&gt;&lt;br/&gt;Conocimiento desigual en FH del protocolo local de vacunación y de cuándo puede iniciarse pese a pauta incompleta, especialmente con vacunas vivas." vertex="1">
+          <mxGeometry height="173" width="247" x="3366" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P06" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P06&lt;/b&gt;&lt;br/&gt;FH detecta pacientes con pruebas prebiológicas o vacunación no completadas/actualizadas; añade gestiones de coordinación y potencial demora." vertex="1">
+          <mxGeometry height="173" width="247" x="3624" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-T08" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#D6EAFE;strokeColor=#96B9DA;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;T08&lt;/b&gt;&lt;br/&gt;La revisión de e-consultas se realiza entre consultas y en algunos casos durante guardias; tiempo real dedicado aún no cuantificado." vertex="1">
+          <mxGeometry height="173" width="247" x="3366" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A31" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A31&lt;/b&gt;&lt;br/&gt;Tras revisión favorable y comprobaciones pertinentes, FH cumplimenta Presalud y tramita la orden administrativa. No equivale a que la indicación se autovalide." vertex="1">
+          <mxGeometry height="173" width="247" x="3891" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A32" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A32&lt;/b&gt;&lt;br/&gt;El farmacéutico busca hueco en la agenda de FH, considerando prioridad y disponibilidad; comunica a Administración la cita que debe trasladarse al paciente." vertex="1">
+          <mxGeometry height="173" width="247" x="4149" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P08" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P08&lt;/b&gt;&lt;br/&gt;No hay tiempo protegido claramente definido para procesar e-consultas; se atienden entre pacientes, huecos o guardias." vertex="1">
+          <mxGeometry height="173" width="247" x="3891" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P09" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P09&lt;/b&gt;&lt;br/&gt;Tres farmacéuticos implicados en distintas áreas, con solo dos consultas físicas para atender pacientes externos. Capacidad/agenda variable." vertex="1">
+          <mxGeometry height="173" width="247" x="4149" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P10" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P10&lt;/b&gt;&lt;br/&gt;Las llamadas telefónicas durante una consulta presencial pueden quedar sin contestar, incluso cuando un clínico comunica urgencias." vertex="1">
+          <mxGeometry height="173" width="247" x="3891" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P11" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P11&lt;/b&gt;&lt;br/&gt;Si no contesta el farmacéutico responsable, una llamada urgente llega a jefatura, que debe volver a localizar al especialista: escalado informal." vertex="1">
+          <mxGeometry height="173" width="247" x="4149" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-T06" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#D6EAFE;strokeColor=#96B9DA;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;T06&lt;/b&gt;&lt;br/&gt;Primera cita FH: alrededor de 7–10 días según grabación; en las notas se citó «menos de 7 días». Cifra provisional por validar y medir." vertex="1">
+          <mxGeometry height="173" width="247" x="3891" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-T07" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#D6EAFE;strokeColor=#96B9DA;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;T07&lt;/b&gt;&lt;br/&gt;La llamada urgente parece acelerar sobre todo el procesamiento de la solicitud; prioridad real y tiempo de citación aún por medir." vertex="1">
+          <mxGeometry height="173" width="247" x="4149" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A35" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A35&lt;/b&gt;&lt;br/&gt;El paciente acude a primera atención farmacéutica y, si procede tras la validación, recibe primera dispensación. Diferenciar educación sobre medicamento de entrenamiento en inyección." vertex="1">
+          <mxGeometry height="173" width="247" x="4416" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-P16" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;P16&lt;/b&gt;&lt;br/&gt;FH no asume sistemáticamente la instrucción práctica de autoadministración; suele realizarla Enfermería de Reuma. FH sí ofrece información farmacoterapéutica." vertex="1">
+          <mxGeometry height="173" width="247" x="4674" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-FH-EXC" parent="carril-3" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;FH-EXC&lt;/b&gt;&lt;br/&gt;En casos puntuales de otras patologías, FH contacta con su Enfermería para apoyar una administración; no se ha confirmado como parte habitual de Reuma." vertex="1">
+          <mxGeometry height="173" width="247" x="4416" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="carril-4" parent="1" style="swimlane;horizontal=0;startSize=205;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=20;spacing=14;fontColor=#263849;fillColor=#E5E8EF;swimlaneFillColor=#F5F6F9;strokeColor=#B2B8C3;strokeWidth=1.3;fillOpacity=100;swimlaneFillOpacity=100;container=1;collapsible=0;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;ADMISIONES&lt;/font&gt;" vertex="1">
+          <mxGeometry height="660" width="8080" x="292" y="3895" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-1" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="730" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-2" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="1255" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-3" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="1780" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-4" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="2305" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-5" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="2830" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-6" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="3355" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-7" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="3880" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-8" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="4405" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-9" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="4930" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-10" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="5455" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-11" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="5980" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-12" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="6505" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-13" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="7030" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="guia-4-14" parent="carril-4" style="line;html=1;strokeColor=#B4C3D3;strokeWidth=1;dashed=1;dashPattern=3 8;opacity=45;movable=0;connectable=0;" value="" vertex="1">
+          <mxGeometry height="630" width="1" x="7555" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A12" parent="carril-4" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A12&lt;/b&gt;&lt;br/&gt;Al solicitar las pruebas se pide/gestiona cita de revisión por Admisiones de Reumatología, intentando que sea lo antes posible y en menos de tres meses." vertex="1">
+          <mxGeometry height="173" width="247" x="1266" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-T03" parent="carril-4" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#D6EAFE;strokeColor=#96B9DA;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;T03&lt;/b&gt;&lt;br/&gt;Vuelta a Reumatología aprox. entre 1 y 3 meses; objetivo: menor demora posible, normalmente antes de tres meses." vertex="1">
+          <mxGeometry height="173" width="247" x="1524" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-ADM-REPROG" parent="carril-4" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFD2DC;strokeColor=#D999AB;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;ADM-REPROG&lt;/b&gt;&lt;br/&gt;Cambios y reprogramaciones de agenda pueden producir demoras o citas perdidas. Falta determinar frecuencia y responsable del rescate." vertex="1">
+          <mxGeometry height="173" width="247" x="2316" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A33" parent="carril-4" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A33&lt;/b&gt;&lt;br/&gt;Administración de FH llama directamente al paciente de inicio para comunicar/confirmar la primera cita, con fecha definida por el farmacéutico." vertex="1">
+          <mxGeometry height="173" width="247" x="3891" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="nota-A34" parent="carril-4" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;spacingTop=13;spacingLeft=12;spacingRight=9;rounded=0;fontFamily=Arial;fontSize=15;fontColor=#253241;fillColor=#FFF2AE;strokeColor=#CDB66C;strokeWidth=1.15;shadow=1;" value="&lt;b&gt;A34&lt;/b&gt;&lt;br/&gt;En seguimiento de FH, Administración comunica las citas mediante SMS o carta, según circuito relatado." vertex="1">
+          <mxGeometry height="173" width="247" x="4941" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="park-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=23;fontColor=#355845;strokeColor=none;fillColor=none;" value="PARKING DE IDEAS · propuestas, NO actividades vigentes" vertex="1">
+          <mxGeometry height="38" width="7400" x="292" y="4605" as="geometry" />
+        </mxCell>
+        <mxCell id="park-bg" parent="1" style="rounded=1;arcSize=8;fillColor=#F2FAF1;strokeColor=#B8D9BC;strokeWidth=1.4;html=1;" value="" vertex="1">
+          <mxGeometry height="430" width="8080" x="292" y="4652" as="geometry" />
+        </mxCell>
+        <mxCell id="idea-I01" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;spacingTop=16;fontSize=16;fontFamily=Arial;fontColor=#29442F;fillColor=#DFF3D7;strokeColor=#A2CEA0;strokeWidth=1.2;shadow=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b style=&quot;&quot;&gt;I01&lt;/b&gt;&lt;br&gt;Revisión clínica agendada sin desplazamiento: revisar pruebas e historia sin citar presencialmente cuando no se necesite exploración; si procede, emitir la e-consulta a FH.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="163" width="1275" x="313" y="4708" as="geometry" />
+        </mxCell>
+        <mxCell id="idea-I02" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;spacingTop=16;fontSize=16;fontFamily=Arial;fontColor=#29442F;fillColor=#DFF3D7;strokeColor=#A2CEA0;strokeWidth=1.2;shadow=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;&lt;b&gt;I02&lt;/b&gt;&lt;br&gt;Acto único coordinado: planificar citas y actuaciones de Reumatología, FH y Enfermería para reducir viajes, especialmente pacientes que viven lejos.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="163" width="1275" x="1663" y="4708" as="geometry" />
+        </mxCell>
+        <mxCell id="idea-I03" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;spacingTop=16;fontSize=16;fontFamily=Arial;fontColor=#29442F;fillColor=#DFF3D7;strokeColor=#A2CEA0;strokeWidth=1.2;shadow=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b style=&quot;&quot;&gt;I03&lt;/b&gt;&lt;br&gt;Asociar primera cita de FH a una cita real de Enfermería Reumatología/Hospital de Día para formación y primera administración, sin forzar huecos.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="163" width="1275" x="3013" y="4708" as="geometry" />
+        </mxCell>
+        <mxCell id="idea-I04" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;spacingTop=16;fontSize=16;fontFamily=Arial;fontColor=#29442F;fillColor=#DFF3D7;strokeColor=#A2CEA0;strokeWidth=1.2;shadow=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;&lt;b&gt;I04&lt;/b&gt;&lt;br&gt;Explorar telefarmacia y entrega de medicación al domicilio o punto cercano autorizado en Tierra de Barros; considerar cadena de frío y recursos.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="163" width="1275" x="4363" y="4708" as="geometry" />
+        </mxCell>
+        <mxCell id="idea-I05" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;spacingTop=16;fontSize=16;fontFamily=Arial;fontColor=#29442F;fillColor=#DFF3D7;strokeColor=#A2CEA0;strokeWidth=1.2;shadow=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;&lt;b&gt;I05&lt;/b&gt;&lt;br&gt;Coordinar agendas entre Reuma, FH y Enfermería, especialmente cuando se necesite acto único o seguimiento tras primera dispensación.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="163" width="1275" x="313" y="4888" as="geometry" />
+        </mxCell>
+        <mxCell id="idea-I06" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;spacingTop=16;fontSize=16;fontFamily=Arial;fontColor=#29442F;fillColor=#DFF3D7;strokeColor=#A2CEA0;strokeWidth=1.2;shadow=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;&lt;b&gt;I06&lt;/b&gt;&lt;br&gt;Sustitución y formación planificada de Enfermería especializada; experiencia aportada de otro centro, no acuerdo adoptado en Mérida.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="163" width="1275" x="1663" y="4888" as="geometry" />
+        </mxCell>
+        <mxCell id="idea-I07" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;spacingTop=16;fontSize=16;fontFamily=Arial;fontColor=#29442F;fillColor=#DFF3D7;strokeColor=#A2CEA0;strokeWidth=1.2;shadow=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;&lt;b&gt;I07&lt;/b&gt;&lt;br&gt;Invitar a Carmen (responsable de Medicina Preventiva) a una próxima sesión para completar el AS-IS, validar incidencias y revisar coordinación.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="163" width="1275" x="3013" y="4888" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" parent="1" style="text;html=1;align=left;fontSize=18;fontStyle=1;fontColor=#293D56;strokeColor=none;fillColor=#CCCCFF;" value="&lt;blockquote style=&quot;margin: 0 0 0 40px; border: none; padding: 0px;&quot;&gt;&lt;font style=&quot;font-size: 72px;&quot;&gt;LEYENDA&lt;/font&gt;&lt;/blockquote&gt;" vertex="1">
+          <mxGeometry height="134" width="4853" x="287" y="5267" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-yellow" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#27343F;fillColor=#FFF2AE;strokeColor=#CDB66C;shadow=1;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;ACTIVIDAD&lt;/font&gt;" vertex="1">
+          <mxGeometry height="223" width="441" x="292" y="5491" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-pink" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#27343F;fillColor=#FFD2DC;strokeColor=#D999AB;shadow=1;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;PROBLEMA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="219" width="551" x="1664" y="5481" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-blue" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#27343F;fillColor=#D6EAFE;strokeColor=#96B9DA;shadow=1;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;TIEMPO / DATO&lt;/font&gt;" vertex="1">
+          <mxGeometry height="209" width="564" x="2992" y="5491" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-green" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#27343F;fillColor=#DFF3D7;strokeColor=#A2CEA0;shadow=1;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;IDEA / PARKING&lt;/font&gt;" vertex="1">
+          <mxGeometry height="209" width="613" x="4342" y="5491" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
