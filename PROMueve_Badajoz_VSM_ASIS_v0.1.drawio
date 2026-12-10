@@ -1,0 +1,443 @@
+<mxfile host="app.diagrams.net" pages="3">
+  <diagram id="page0" name="01 · AS-IS Reumatología">
+    <mxGraphModel dx="1289" dy="563" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="5375" pageHeight="2390" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=32;fontStyle=1;align=left;verticalAlign=middle;spacing=10;" value="PROMUEVE BADAJOZ · PIZARRA LEAN · REUMATOLOGÍA / APs" vertex="1">
+          <mxGeometry height="44" width="5345" x="15" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=19;fontStyle=0;align=left;verticalAlign=middle;spacing=10;" value="AS-IS · REU-S1 · Borrador para contrastar 11/12/2026 · Recorrido de izquierda a derecha · No todas las actuaciones aplican a todos los pacientes" vertex="1">
+          <mxGeometry height="36" width="5345" x="15" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#253E52;fontColor=#FFFFFF;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="01 · Acceso y primera cita" vertex="1">
+          <mxGeometry height="42" width="567" x="220" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#253E52;fontColor=#FFFFFF;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="02 · Primera consulta" vertex="1">
+          <mxGeometry height="42" width="567" x="790" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#253E52;fontColor=#FFFFFF;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="03 · Pruebas y citación" vertex="1">
+          <mxGeometry height="42" width="567" x="1360" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#253E52;fontColor=#FFFFFF;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="04 · Confirmación diagnóstica" vertex="1">
+          <mxGeometry height="42" width="567" x="1930" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#253E52;fontColor=#FFFFFF;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="05 · Control inicial" vertex="1">
+          <mxGeometry height="42" width="567" x="2500" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#253E52;fontColor=#FFFFFF;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="06 · Seguimiento a 3 meses" vertex="1">
+          <mxGeometry height="42" width="567" x="3070" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#253E52;fontColor=#FFFFFF;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="07 · Control y continuidad" vertex="1">
+          <mxGeometry height="42" width="567" x="3640" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#253E52;fontColor=#FFFFFF;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="08 · Preparación biológico" vertex="1">
+          <mxGeometry height="42" width="567" x="4210" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#253E52;fontColor=#FFFFFF;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="09 · Interfaz FH · continuar" vertex="1">
+          <mxGeometry height="42" width="567" x="4780" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" parent="1" style="rounded=0;strokeColor=#B9C9D3;strokeWidth=1;fillColor=#F6F9FB;" value="" vertex="1">
+          <mxGeometry height="670" width="5355" x="10" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#DCE7EF;fontColor=#233D50;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="Reumatología" vertex="1">
+          <mxGeometry height="670" width="200" x="10" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" parent="1" style="rounded=0;strokeColor=#B9C9D3;strokeWidth=1;fillColor=#FFFFFF;" value="" vertex="1">
+          <mxGeometry height="500" width="5355" x="10" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#DCE7EF;fontColor=#233D50;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="Enfermería de Reuma" vertex="1">
+          <mxGeometry height="500" width="200" x="10" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="n16" parent="1" style="rounded=0;strokeColor=#B9C9D3;strokeWidth=1;fillColor=#F6F9FB;" value="" vertex="1">
+          <mxGeometry height="180" width="5355" x="10" y="1325" as="geometry" />
+        </mxCell>
+        <mxCell id="n17" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#DCE7EF;fontColor=#233D50;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="Secretaría de Reuma" vertex="1">
+          <mxGeometry height="180" width="200" x="10" y="1325" as="geometry" />
+        </mxCell>
+        <mxCell id="n18" parent="1" style="rounded=0;strokeColor=#B9C9D3;strokeWidth=1;fillColor=#FFFFFF;" value="" vertex="1">
+          <mxGeometry height="180" width="5355" x="10" y="1505" as="geometry" />
+        </mxCell>
+        <mxCell id="n19" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#DCE7EF;fontColor=#233D50;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="Admisiones" vertex="1">
+          <mxGeometry height="180" width="200" x="10" y="1505" as="geometry" />
+        </mxCell>
+        <mxCell id="n20" parent="1" style="rounded=0;strokeColor=#B9C9D3;strokeWidth=1;fillColor=#F6F9FB;" value="" vertex="1">
+          <mxGeometry height="180" width="5355" x="10" y="1685" as="geometry" />
+        </mxCell>
+        <mxCell id="n21" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#DCE7EF;fontColor=#233D50;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="Radiología" vertex="1">
+          <mxGeometry height="180" width="200" x="10" y="1685" as="geometry" />
+        </mxCell>
+        <mxCell id="n22" parent="1" style="rounded=0;strokeColor=#B9C9D3;strokeWidth=1;fillColor=#FFFFFF;" value="" vertex="1">
+          <mxGeometry height="180" width="5355" x="10" y="1865" as="geometry" />
+        </mxCell>
+        <mxCell id="n23" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#DCE7EF;fontColor=#233D50;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="Medicina Preventiva" vertex="1">
+          <mxGeometry height="180" width="200" x="10" y="1865" as="geometry" />
+        </mxCell>
+        <mxCell id="n24" parent="1" style="rounded=0;strokeColor=#B9C9D3;strokeWidth=1;fillColor=#F6F9FB;" value="" vertex="1">
+          <mxGeometry height="180" width="5355" x="10" y="2045" as="geometry" />
+        </mxCell>
+        <mxCell id="n25" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=#DCE7EF;fontColor=#233D50;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=10;" value="Farmacia Hospitalaria" vertex="1">
+          <mxGeometry height="180" width="200" x="10" y="2045" as="geometry" />
+        </mxCell>
+        <mxCell id="n26" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="220" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n27" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="790" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="1360" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n29" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="1930" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n30" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="2500" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n31" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="3070" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n32" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="3640" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n33" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="4210" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n34" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="4780" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n35" parent="1" style="shape=line;direction=south;strokeColor=#A9BBC8;dashed=1;dashPattern=4 4;" value="" vertex="1">
+          <mxGeometry height="2070" width="1" x="5350" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="n36" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Jefe de servicio revisa e-consulta y asigna agenda monográfica.&#xa;BAD-REU-001" vertex="1">
+          <mxGeometry height="152" width="260" x="232" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n37" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Destinos: inflamatoria alta resolución; artritis inicio; autoinmunes; EspA inicio; osteoporosis.&#xa;BAD-REU-031/032" vertex="1">
+          <mxGeometry height="152" width="260" x="504" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n38" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#D6EAFE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Adjunto: 30 min primera / 20 seguimiento. Residente supervisado: 45 / 30 min.&#xa;BAD-REU-033" vertex="1">
+          <mxGeometry height="152" width="260" x="232" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n39" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="≈20% llega sin analítica o con parámetros incompletos (estimación).&#xa;BAD-REU-034/036" vertex="1">
+          <mxGeometry height="152" width="260" x="504" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n40" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Faltan Rx de zonas afectadas; frecuencia desconocida.&#xa;BAD-REU-038" vertex="1">
+          <mxGeometry height="152" width="260" x="232" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n41" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Patología inflamatoria desviada a Interna o Traumatología.&#xa;BAD-REU-035" vertex="1">
+          <mxGeometry height="152" width="260" x="504" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n42" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="No se identifica protocolo de pruebas previas por sospecha.&#xa;BAD-REU-039" vertex="1">
+          <mxGeometry height="152" width="260" x="232" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="n43" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Medir demora revisión e-consulta → primera visita.&#xa;PEND-001" vertex="1">
+          <mxGeometry height="152" width="260" x="504" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="n44" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Admisiones cita primera visita en agenda asignada.&#xa;BAD-REU-021" vertex="1">
+          <mxGeometry height="152" width="260" x="232" y="1515" as="geometry" />
+        </mxCell>
+        <mxCell id="n45" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Anamnesis, entrevista, exploración y revisión de datos AP/paciente.&#xa;BAD-REU-042" vertex="1">
+          <mxGeometry height="152" width="260" x="802" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n46" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Si faltan pruebas: volante de analítica y orden de imagen.&#xa;BAD-REU-045" vertex="1">
+          <mxGeometry height="152" width="260" x="1074" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n47" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Si no se confirma diagnóstico: revisión posterior de resultados. Si se confirma: acto único (rama a precisar).&#xa;BAD-REU-043" vertex="1">
+          <mxGeometry height="152" width="260" x="802" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n48" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Muchos pacientes salen ya con tratamiento si orientación clínica suficiente.&#xa;BAD-REU-046" vertex="1">
+          <mxGeometry height="152" width="260" x="1074" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n49" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Inicio de tratamiento sin evaluación basal registrada; valoraciones sin cálculo o registro.&#xa;BAD-REU-044/047" vertex="1">
+          <mxGeometry height="152" width="260" x="802" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n50" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Retrabajo de recuperación de datos para estudios; parte de datos irrecuperable.&#xa;BAD-REU-048" vertex="1">
+          <mxGeometry height="152" width="260" x="1074" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n51" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Buscar primer hueco disponible para revisión de pruebas.&#xa;BAD-REU-005" vertex="1">
+          <mxGeometry height="152" width="260" x="802" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="n52" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#D6EAFE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Objetivo: revisión lo antes posible, 1–3 meses como máximo deseado.&#xa;BAD-REU-050" vertex="1">
+          <mxGeometry height="152" width="260" x="1074" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="n53" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Secretaría gestiona las citas de seguimiento.&#xa;BAD-REU-037" vertex="1">
+          <mxGeometry height="152" width="260" x="802" y="1335" as="geometry" />
+        </mxCell>
+        <mxCell id="n54" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Demora superior al objetivo; extremos 8–9 meses. No hay huecos específicos de resultados.&#xa;BAD-REU-051/053" vertex="1">
+          <mxGeometry height="152" width="260" x="1372" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n55" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Huecos de residentes: brotes, informes, espontáneos, resultados (alcance a contrastar).&#xa;BAD-REU-026" vertex="1">
+          <mxGeometry height="152" width="260" x="1644" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n56" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Informe al paciente con pruebas y previsión de revisión.&#xa;BAD-REU-056" vertex="1">
+          <mxGeometry height="152" width="260" x="1372" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n57" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Volante de analítica: extracción hospital o centro de salud si procede. Sin problema relevante referido.&#xa;BAD-REU-065" vertex="1">
+          <mxGeometry height="152" width="260" x="1644" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n58" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Libro individual: anotar pacientes, pruebas y actuaciones pendientes; revisar periódicamente.&#xa;BAD-REU-059" vertex="1">
+          <mxGeometry height="152" width="260" x="1372" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n59" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Trabajo no agendado, información dispersa, dependencia del profesional; sin cobertura identificada.&#xa;BAD-REU-060/061/068" vertex="1">
+          <mxGeometry height="152" width="260" x="1644" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n60" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Incidencias detectadas por reclamación o consulta sin prueba.&#xa;BAD-REU-055" vertex="1">
+          <mxGeometry height="152" width="260" x="1372" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="n61" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Si faltan pruebas: acotar diagnóstico, completar pruebas y volver al libro. Retrabajo.&#xa;BAD-REU-067" vertex="1">
+          <mxGeometry height="152" width="260" x="1644" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="n62" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Extracción urgente si Enfermería disponible; a veces se localiza al enfermero.&#xa;BAD-REU-066" vertex="1">
+          <mxGeometry height="152" width="260" x="1372" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="n63" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="≈10% citas de seguimiento no ejecutadas (estimación; no órdenes perdidas).&#xa;BAD-REU-052" vertex="1">
+          <mxGeometry height="152" width="260" x="1372" y="1335" as="geometry" />
+        </mxCell>
+        <mxCell id="n64" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Si médico cita seguimiento, puede omitirse cita Rx por administrativa.&#xa;BAD-REU-024" vertex="1">
+          <mxGeometry height="152" width="260" x="1644" y="1335" as="geometry" />
+        </mxCell>
+        <mxCell id="n65" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="RM citada por Radiología; Rx citada desde Reuma (médico/administrativa).&#xa;BAD-REU-057/058" vertex="1">
+          <mxGeometry height="152" width="260" x="1372" y="1695" as="geometry" />
+        </mxCell>
+        <mxCell id="n66" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="RM no se cita si falta cita de seguimiento. Mecanismo de rescate pendiente.&#xa;BAD-REU-023" vertex="1">
+          <mxGeometry height="152" width="260" x="1644" y="1695" as="geometry" />
+        </mxCell>
+        <mxCell id="n67" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Servicio con citación autónoma: ¿Preventiva o Nuclear? Confirmar.&#xa;BAD-REU-025 / PEND-014" vertex="1">
+          <mxGeometry height="152" width="260" x="1372" y="1875" as="geometry" />
+        </mxCell>
+        <mxCell id="n68" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Revisar pruebas y confirmar diagnóstico cuando sea posible; valoración clínica.&#xa;BAD-REU-043/002" vertex="1">
+          <mxGeometry height="152" width="260" x="1942" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n69" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="EVA dolor/global, constantes sin precisar, NAT/NAD, piel, exploración; RAPID3 variable.&#xa;BAD-REU-002" vertex="1">
+          <mxGeometry height="152" width="260" x="2214" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n70" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Cada profesional su checklist; DAPSA/DAS28 no calculados habitualmente.&#xa;BAD-REU-003/004" vertex="1">
+          <mxGeometry height="152" width="260" x="1942" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n71" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Paciente sale con tratamiento (inicio o continuidad); habitual sistémico convencional.&#xa;BAD-REU-046/069" vertex="1">
+          <mxGeometry height="152" width="260" x="2214" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n72" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Entrega 2 volantes analítica; planifica control telefónico y presencial.&#xa;BAD-REU-069" vertex="1">
+          <mxGeometry height="152" width="260" x="1942" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n73" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Cuantificar acto único y precisar batería de índices por patología.&#xa;PEND-002/003" vertex="1">
+          <mxGeometry height="152" width="260" x="2214" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n74" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Citar seguimiento presencial según agenda.&#xa;BAD-REU-037" vertex="1">
+          <mxGeometry height="152" width="260" x="1942" y="1335" as="geometry" />
+        </mxCell>
+        <mxCell id="n75" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Revisión telefónica prevista 4–6 semanas: analítica, evolución, efectos adversos y posible ajuste médico.&#xa;BAD-REU-007" vertex="1">
+          <mxGeometry height="152" width="260" x="2512" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n76" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Control telefónico no agendado: anotado en libro individual.&#xa;BAD-REU-070" vertex="1">
+          <mxGeometry height="152" width="260" x="2784" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n77" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Variante A: profesional llama. Variante B: paciente debe llamar.&#xa;BAD-REU-071" vertex="1">
+          <mxGeometry height="152" width="260" x="2512" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n78" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Paciente llama sin hora; teléfono sin atención garantizada.&#xa;BAD-REU-012" vertex="1">
+          <mxGeometry height="152" width="260" x="2784" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n79" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Solo Eugenio: control presencial a 2 meses EN LUGAR del telefónico inicial.&#xa;BAD-REU-008" vertex="1">
+          <mxGeometry height="152" width="260" x="2512" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n80" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="¿Qué ocurre si no hay contacto o analítica? ¿Registro del resultado?&#xa;PEND-016" vertex="1">
+          <mxGeometry height="152" width="260" x="2784" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n81" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Revisión presencial a 3 meses del inicio: EVA, NAT/NAD, exploración, RAPID3, piel, efectos adversos.&#xa;BAD-REU-009/072" vertex="1">
+          <mxGeometry height="152" width="260" x="3082" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n82" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Persisten variabilidad y registro irregular de escalas; vinculado a valoración basal.&#xa;BAD-REU-003/004" vertex="1">
+          <mxGeometry height="152" width="260" x="3354" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n83" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Carmen: paso programado por Enfermería antes de consulta médica.&#xa;BAD-REU-011" vertex="1">
+          <mxGeometry height="152" width="260" x="3082" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n84" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Resto: paso selectivo o a demanda; no sistemático.&#xa;BAD-REU-073" vertex="1">
+          <mxGeometry height="152" width="260" x="3354" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n85" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Agenda propia: cita 10 min antes de consulta médica (modelo Carmen).&#xa;BAD-REU-011" vertex="1">
+          <mxGeometry height="152" width="260" x="3082" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="n86" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Puede recoger constantes, RAPID3 y escalas indicadas. No recuentos articulares en modelo descrito.&#xa;BAD-REU-074" vertex="1">
+          <mxGeometry height="152" width="260" x="3354" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="n87" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Uso no sistemático; actividad a demanda no siempre visible.&#xa;BAD-REU-077" vertex="1">
+          <mxGeometry height="152" width="260" x="3082" y="997" as="geometry" />
+        </mxCell>
+        <mxCell id="n88" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#D6EAFE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Disponibilidad referida ≈2–3 días/semana. Antes tiempo completo (confirmar).&#xa;BAD-REU-077" vertex="1">
+          <mxGeometry height="152" width="260" x="3354" y="997" as="geometry" />
+        </mxCell>
+        <mxCell id="n89" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Revisión de analítica: alcance pendiente. ¿ECG? Confirmar.&#xa;BAD-REU-075 / PEND-021" vertex="1">
+          <mxGeometry height="152" width="260" x="3082" y="1159" as="geometry" />
+        </mxCell>
+        <mxCell id="n90" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Seguimiento cada 3 meses hasta alcanzar control; reevaluar cuando proceda.&#xa;BAD-REU-078" vertex="1">
+          <mxGeometry height="152" width="260" x="3652" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n91" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="¿Control? Mínima actividad, remisión o estabilidad con limitaciones. Criterios a precisar.&#xa;BAD-REU-079" vertex="1">
+          <mxGeometry height="152" width="260" x="3924" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n92" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#D6EAFE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Si control: objetivo 4–6 meses; práctica referida 6 meses o más.&#xa;BAD-REU-080" vertex="1">
+          <mxGeometry height="152" width="260" x="3652" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n93" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#D6EAFE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Estimación Silvia: algunos intervalos 6–8/9 meses. No medido.&#xa;BAD-REU-080" vertex="1">
+          <mxGeometry height="152" width="260" x="3924" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n94" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Si insuficiencia/pérdida de control: reevaluar y valorar biológico cuando esté indicado.&#xa;BAD-REU-081" vertex="1">
+          <mxGeometry height="152" width="260" x="3652" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="n95" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Solicitar analítica, serologías, QuantiFERON, Rx tórax y orden a Preventiva.&#xa;BAD-REU-081" vertex="1">
+          <mxGeometry height="152" width="260" x="4222" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n96" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Pruebas pendientes pueden retrasar inicio. Requisitos locales a contrastar.&#xa;BAD-REU-086" vertex="1">
+          <mxGeometry height="152" width="260" x="4494" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n97" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Algunos emiten orden clínica anticipada a FH para avisar de próximo paciente.&#xa;BAD-REU-083" vertex="1">
+          <mxGeometry height="152" width="260" x="4222" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n98" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Reuma refiere no esperar vacunación. Percepción de demora de FH. Contrastar ambos relatos.&#xa;BAD-REU-084/085" vertex="1">
+          <mxGeometry height="152" width="260" x="4494" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="n99" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Extracción y revisión de QuantiFERON a los 4 días; anotación en libro.&#xa;BAD-REU-082" vertex="1">
+          <mxGeometry height="152" width="260" x="4222" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="n100" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="¿Cómo se comunica resultado, quién actúa y quién cubre ausencias?&#xa;PEND-023" vertex="1">
+          <mxGeometry height="152" width="260" x="4494" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="n101" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Radiografía de tórax, si corresponde al estudio solicitado.&#xa;BAD-REU-081" vertex="1">
+          <mxGeometry height="152" width="260" x="4222" y="1695" as="geometry" />
+        </mxCell>
+        <mxCell id="n102" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Orden clínica a Medicina Preventiva. Circuito de vacunas por reconstruir.&#xa;BAD-REU-081" vertex="1">
+          <mxGeometry height="152" width="260" x="4222" y="1875" as="geometry" />
+        </mxCell>
+        <mxCell id="n103" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Contrastar criterios de inicio, órdenes clínicas, vacunas y espera por requisitos.&#xa;PEND-024/025" vertex="1">
+          <mxGeometry height="152" width="260" x="4792" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n104" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Medir tiempos de preparación, validación y dispensación por separado.&#xa;PEND-026" vertex="1">
+          <mxGeometry height="152" width="260" x="5064" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="n105" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Educación/entrenamiento en inicio biológico referido. Precisar primera administración.&#xa;BAD-REU-076" vertex="1">
+          <mxGeometry height="152" width="260" x="4792" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="n106" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Relato previo FH: espera requisitos vacunales. Discrepancia con Reuma, no consenso.&#xa;BAD-REU-084/085" vertex="1">
+          <mxGeometry height="152" width="260" x="4792" y="2055" as="geometry" />
+        </mxCell>
+        <mxCell id="n107" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;strokeWidth=1;fontColor=#263746;fontSize=17;align=left;verticalAlign=middle;spacing=10;" value="Continuar sesión: validación, dispensación, coordinación con Enfermería y seguimiento.&#xa;PEND-022/024" vertex="1">
+          <mxGeometry height="152" width="260" x="5064" y="2055" as="geometry" />
+        </mxCell>
+        <mxCell id="n108" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacing=10;" value="LEYENDA" vertex="1">
+          <mxGeometry height="42" width="180" x="10" y="2240" as="geometry" />
+        </mxCell>
+        <mxCell id="n109" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFF2AE;strokeColor=#B1BDC4;fontColor=#263746;fontSize=17;" value="Actividad / decisión" vertex="1">
+          <mxGeometry height="48" width="290" x="200" y="2240" as="geometry" />
+        </mxCell>
+        <mxCell id="n110" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FFD2DC;strokeColor=#B1BDC4;fontColor=#263746;fontSize=17;" value="Problema / riesgo" vertex="1">
+          <mxGeometry height="48" width="290" x="510" y="2240" as="geometry" />
+        </mxCell>
+        <mxCell id="n111" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#D6EAFE;strokeColor=#B1BDC4;fontColor=#263746;fontSize=17;" value="Dato / tiempo referido" vertex="1">
+          <mxGeometry height="48" width="290" x="820" y="2240" as="geometry" />
+        </mxCell>
+        <mxCell id="n112" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;fontColor=#263746;fontSize=17;" value="Pendiente de contrastar" vertex="1">
+          <mxGeometry height="48" width="290" x="1130" y="2240" as="geometry" />
+        </mxCell>
+        <mxCell id="n113" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#B1BDC4;fontColor=#263746;fontSize=17;" value="Idea (página 2)" vertex="1">
+          <mxGeometry height="48" width="290" x="1440" y="2240" as="geometry" />
+        </mxCell>
+        <mxCell id="n114" parent="1" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=18;fontStyle=0;align=left;verticalAlign=middle;spacing=10;" value="PUNTO DE CORTE: preparación e interfaz de inicio. No se representa como inicio efectivo ni validación FH.  ·  Fuente: fotos F1–F5 y reconstrucción con Silvia; acta viva v0.6.  ·  Sin datos de pacientes." vertex="1">
+          <mxGeometry height="48" width="5345" x="10" y="2305" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page1" name="02 · Parking de ideas">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1900" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n115" value="PROMUEVE BADAJOZ · PARKING DE IDEAS" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=32;fontStyle=1;align=left;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="15" width="1850" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n116" value="REU-S1 · Propuestas agrupadas, sin priorizar · No forman parte del AS-IS" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=20;fontStyle=0;align=left;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="70" width="1850" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="n117" value="Protocolo de derivación AP&#xa;&#xa;Cartera, criterios, e-consulta. Reflexión posterior de Silvia.&#xa;&#xa;BAD-REU-040" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="25" y="135" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n118" value="Pruebas previas pertinentes&#xa;&#xa;Favorecer acto único sin sobreutilización. Reflexión posterior de Silvia.&#xa;&#xa;BAD-REU-041" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="490" y="135" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n119" value="Evaluación clínica homogénea&#xa;&#xa;Basal y seguimiento: índices, escalas y registro, según patología.&#xa;&#xa;BAD-REU-049" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="955" y="135" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n120" value="Anticipar estudio prebiológico&#xa;&#xa;Perfiles seleccionados; analítica, serología, imagen, QuantiFERON, Preventiva.&#xa;&#xa;BAD-REU-019/020" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="135" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n121" value="Optimizar agendas&#xa;&#xa;Huecos prioritarios y residentes para revisión y controles.&#xa;&#xa;BAD-REU-054/006" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="25" y="400" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n122" value="Citación integral&#xa;&#xa;Completar conjunto de citas pertinentes; evitar omisiones al repartir tareas.&#xa;&#xa;BAD-REU-062/028" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="490" y="400" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n123" value="Visibilizar actividad&#xa;&#xa;Agendar controles telefónicos, vigilancia y revisiones.&#xa;&#xa;BAD-REU-063" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="955" y="400" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n124" value="Paso sistemático por Enfermería&#xa;&#xa;Modelo Carmen; valorar dotación y redistribución.&#xa;&#xa;BAD-REU-064/087" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="400" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n125" value="Control inicial de sistémico&#xa;&#xa;Valorar Enfermería o AP para analítica y contacto; escalado médico.&#xa;&#xa;BAD-REU-016/075" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="25" y="665" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n126" value="Formación JARA&#xa;&#xa;Mejorar uso de herramienta de citación.&#xa;&#xa;BAD-REU-017" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="490" y="665" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n127" value="Canal telefónico&#xa;&#xa;Enfermería o TCAE, con cobertura, registro y escalado definido.&#xa;&#xa;BAD-REU-018" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#DFF3D7;strokeColor=#A6BF9D;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="955" y="665" width="440" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n128" value="Interfaz vacunas Reuma–FH–Preventiva: cuestión abierta, no solución acordada. Las propuestas deberán revisarse con el equipo." style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=21;fontStyle=1;align=left;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="25" y="960" width="1800" height="65" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page2" name="03 · Preguntas para la sesión">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1700" pageHeight="1350" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n129" value="REU-S2 · PREGUNTAS DE CONTRASTE" style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=31;fontStyle=1;align=left;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="25" y="15" width="1640" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="n130" value="Prioridad: cerrar el AS-IS y reconstruir la interfaz con FH, no resolver todo el parking." style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=20;fontStyle=0;align=left;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="25" y="70" width="1640" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="n131" value="Acceso y seguimiento&#xa;&#xa;Demora e-consulta→primera visita; demora habitual revisión; denominador del 10% de citas no ejecutadas.&#xa;&#xa;PEND-001 / 004 / 005" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="25" y="145" width="795" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n132" value="Pruebas y citación&#xa;&#xa;¿RM se reactiva al dar cita? ¿Servicio autónomo: Nuclear o Preventiva?&#xa;&#xa;PEND-009 / 014" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="850" y="145" width="795" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n133" value="Enfermería&#xa;&#xa;Dedicación y servicios compartidos; revisión analítica; ¿ECG?&#xa;&#xa;PEND-015 / 021" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="25" y="390" width="795" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n134" value="Continuidad y alertas&#xa;&#xa;¿Qué ocurre si no contactan? QuantiFERON: resultado, alerta, actuación y cobertura.&#xa;&#xa;PEND-016 / 023" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="850" y="390" width="795" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n135" value="Control clínico&#xa;&#xa;Criterios de control y batería de índices por patología; constantes/comorbilidades.&#xa;&#xa;PEND-020 / 003" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="25" y="635" width="795" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n136" value="Interfaz FH&#xa;&#xa;Orden clínica, requisitos, validación, dispensación, educación/administración.&#xa;&#xa;PEND-022 / 024" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="850" y="635" width="795" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n137" value="Vacunación y demoras&#xa;&#xa;Alinear criterios según situación clínica. Medir tiempos de preparación y validación por separado.&#xa;&#xa;PEND-025 / 026" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="25" y="880" width="795" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n138" value="Capacidad real&#xa;&#xa;Permisos y huecos; actividad no agendada de médicos y Enfermería; dedicación efectiva.&#xa;&#xa;PEND-006 / 012" style="rounded=1;arcSize=5;whiteSpace=wrap;html=0;fillColor=#F3F4F6;strokeColor=#B1BDC4;fontColor=#263746;fontSize=22;align=left;spacing=15;" vertex="1" parent="1">
+          <mxGeometry x="850" y="880" width="795" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n139" value="No recoger datos identificativos de pacientes. Resto de cuestiones: acta viva v0.6." style="rounded=0;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontColor=#263746;fontSize=18;fontStyle=0;align=left;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="25" y="1155" width="1600" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
